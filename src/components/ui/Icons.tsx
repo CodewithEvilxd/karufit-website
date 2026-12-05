@@ -262,7 +262,7 @@ export const SlidersIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }
   </svg>
 );
 
-export const SplitIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const SplitIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -279,7 +279,7 @@ export const SplitIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) 
   </svg>
 );
 
-export const MergeIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const MergeIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -297,7 +297,7 @@ export const MergeIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) 
   </svg>
 );
 
-export const RotateIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const RotateIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -354,7 +354,7 @@ export const AndroidIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }
   </svg>
 );
 
-export const AppleIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const AppleIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -366,7 +366,7 @@ export const AppleIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) 
   </svg>
 );
 
-export const MoonIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const MoonIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -382,7 +382,7 @@ export const MoonIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) =
   </svg>
 );
 
-export const SunIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const SunIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -423,7 +423,7 @@ export const CopyIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) =
   </svg>
 );
 
-export const ChevronDownIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const ChevronDownIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}
@@ -474,7 +474,7 @@ export const CodeIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) =
   </svg>
 );
 
-export const ShareIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
+const ShareIcon: React.FC<IconProps> = ({ className = 'w-5 h-5', size }) => (
   <svg
     width={size}
     height={size}

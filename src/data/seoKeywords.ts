@@ -8,7 +8,7 @@
  * Applebot, and AI LLM search crawlers like Perplexity & ChatGPT Search).
  */
 
-export interface SeoEntity {
+interface SeoEntity {
   name: string;
   alternateNames?: string[];
   description: string;
@@ -191,7 +191,7 @@ export const CORE_KEYWORD_TAXONOMY = {
  * Generates an extensive semantic corpus across actions, formats, platforms,
  * document types, and developer identifiers to maximize long-tail coverage.
  */
-export function generateAllSeoKeywords(): string[] {
+function generateAllSeoKeywords(): string[] {
   const actions = [
     'compress', 'shrink', 'reduce size of', 'optimize', 'merge', 'split',
     'protect', 'encrypt', 'unlock', 'decrypt', 'watermark', 'bates stamp',

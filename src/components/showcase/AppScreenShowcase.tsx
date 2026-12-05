@@ -327,11 +327,11 @@ export const AppScreenShowcase: React.FC = () => {
         <div
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 animate-in fade-in select-none"
+          className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/80 backdrop-blur-sm p-3 sm:p-4 animate-in fade-in select-none"
           onClick={() => setIsModalOpen(false)}
         >
           <div
-            className="relative bg-white border-2 border-[#161424] rounded-3xl max-w-2xl w-full p-6 shadow-scribely-lg max-h-[90vh] overflow-y-auto"
+            className="relative bg-white border-2 border-[#161424] rounded-3xl max-w-2xl w-full p-4 sm:p-6 shadow-scribely-lg max-h-[calc(100dvh-1.5rem)] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b-2 border-dashed border-[#161424]/20 pb-4 mb-4">
@@ -352,7 +352,7 @@ export const AppScreenShowcase: React.FC = () => {
             </div>
 
             <div className="flex flex-col md:flex-row gap-6 items-center">
-              <div className="relative w-64 h-[480px] rounded-2xl overflow-hidden border-2 border-[#161424] bg-[#1A1A24] shrink-0">
+              <div className="relative w-[min(16rem,70vw)] h-[min(68dvh,30rem)] rounded-2xl overflow-hidden border-2 border-[#161424] bg-[#1A1A24] shrink-0">
                 <Image
                   src={current.imageSrc}
                   alt={current.title}

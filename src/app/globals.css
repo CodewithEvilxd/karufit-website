@@ -35,10 +35,45 @@ html {
 body {
   background-color: var(--color-canvas);
   color: var(--color-ink);
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Keep media and long technical strings inside narrow viewports. */
+img,
+video,
+canvas {
+  max-width: 100%;
+}
+
+pre,
+code {
+  overflow-wrap: anywhere;
+}
+
+.safe-area-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.safe-area-bottom {
+  bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Modern Apple typography rules: display font hierarchy, balanced wraps, tight tracking */
@@ -60,26 +95,18 @@ p, li {
   color: #17365D;
 }
 
-/* Authentic Brutalist Custom Scrollbar */
+/* Keep scrolling available while hiding the visual scrollbar. */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 ::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+  display: none;
+  width: 0;
+  height: 0;
 }
-
-::-webkit-scrollbar-track {
-  background: #FAF8F5;
-  border-left: 2px solid #161424;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #17365D;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #0284C7;
-}
-
 /* Range input accent */
 input[type='range'] {
   accent-color: #17365D;

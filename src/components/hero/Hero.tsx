@@ -280,7 +280,15 @@ export const Hero: React.FC = () => {
         {/* =========================================================================
             FLAGSHIP ANDROID SMARTPHONE MOCKUP (Clean, Centered)
            ========================================================================= */}
-        <div className="w-full max-w-sm mx-auto flex flex-col items-center mt-8 sm:mt-12 pt-2 select-none">
+        <div className="relative w-full max-w-sm mx-auto flex flex-col items-center mt-8 sm:mt-12 pt-2 select-none">
+          <Image
+            src="/assets/stickers/trazo/instant-camera-full.svg"
+            alt=""
+            aria-hidden="true"
+            width={72}
+            height={72}
+            className="pointer-events-none absolute -top-5 right-2 z-20 w-12 rotate-6 drop-shadow-md sm:-top-3 sm:-right-4 sm:w-16"
+          />
           {/* Centerpiece: Flagship Android Smartphone Mockup */}
           <div className="relative w-full max-w-[340px] sm:max-w-[370px] bg-[#161424] border-4 border-[#161424] rounded-[3.2rem] p-3 shadow-scribely-lg hover:shadow-scribely-xl transition-all">
             {/* Outer Titanium Trim Edge */}

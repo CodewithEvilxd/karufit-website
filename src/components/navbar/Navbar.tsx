@@ -32,6 +32,10 @@ export const Navbar: React.FC = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [pathname]);
+
   const handleToggleSound = () => {
     const newState = soundFx.toggle();
     setSoundOn(newState);
@@ -46,8 +50,8 @@ export const Navbar: React.FC = () => {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 px-4 pt-3 sm:pt-4 pointer-events-none select-none">
-      <div className="max-w-5xl mx-auto flex items-center justify-between">
+    <header className="safe-area-top fixed top-0 left-0 right-0 z-50 px-4 pt-3 sm:pt-4 pointer-events-none select-none">
+      <div className="relative max-w-5xl mx-auto flex items-center justify-between">
         {/* Floating Minimal Pill Dock with 3D Tactile Back Shadow */}
         <div
           className={`pointer-events-auto flex items-center justify-between w-full px-4 sm:px-5 py-2.5 rounded-full border-2 border-[#161424] bg-[#FAF8F5]/90 backdrop-blur-2xl transition-all duration-300 ease-fluid ${
@@ -92,11 +96,11 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Right Action Buttons */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             {/* Audio Equalizer Waveform FX Toggle */}
             <button
               onClick={handleToggleSound}
-              className="px-2.5 py-1.5 rounded-full border-2 border-[#161424] bg-white hover:bg-[#FEF08A] text-[#161424] shadow-[2px_2px_0px_#161424] active:translate-x-[1px] active:translate-y-[1px] active:shadow-[0px_0px_0px_#161424] transition-all duration-150 ease-fluid flex items-center gap-1.5 cursor-pointer"
+              className="hidden sm:flex px-2.5 py-1.5 rounded-full border-2 border-[#161424] bg-white hover:bg-[#FEF08A] text-[#161424] shadow-[2px_2px_0px_#161424] active:translate-x-[1px] active:translate-y-[1px] active:shadow-[0px_0px_0px_#161424] transition-all duration-150 ease-fluid items-center gap-1.5 cursor-pointer"
               title={soundOn ? 'Mute audio feedback' : 'Enable audio feedback'}
               aria-label="Toggle sound FX"
             >
@@ -117,11 +121,10 @@ export const Navbar: React.FC = () => {
             </button>
 
             {/* Tactile Solar Yellow CTA Button with 3D Back Shadow */}
-            <Link href="/downloads">
-              <button className="px-4 py-1.5 rounded-full border-2 border-[#161424] bg-gradient-to-b from-[#FEF08A] to-[#FDE047] text-[#161424] font-mono font-bold text-xs shadow-[2px_2px_0px_#161424] hover:shadow-[3px_3px_0px_#161424] active:translate-x-[1px] active:translate-y-[1px] active:shadow-[0px_0px_0px_#161424] transition-all duration-150 ease-fluid flex items-center gap-1.5 cursor-pointer">
+            <Link href="/downloads" className="px-3 sm:px-4 py-1.5 rounded-full border-2 border-[#161424] bg-gradient-to-b from-[#FEF08A] to-[#FDE047] text-[#161424] font-mono font-bold text-xs shadow-[2px_2px_0px_#161424] hover:shadow-[3px_3px_0px_#161424] active:translate-x-[1px] active:translate-y-[1px] active:shadow-[0px_0px_0px_#161424] transition-all duration-150 ease-fluid flex items-center gap-1 sm:gap-1.5 cursor-pointer">
                 <AndroidIcon className="w-3.5 h-3.5 text-emerald-800" />
-                <span>Get APK</span>
-              </button>
+                <span className="hidden min-[360px]:inline">Get APK</span>
+                <span className="min-[360px]:hidden">APK</span>
             </Link>
 
             {/* Mobile Hamburger Button */}
@@ -129,6 +132,8 @@ export const Navbar: React.FC = () => {
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="md:hidden p-1.5 rounded-full border border-[#161424]/15 text-[#161424] bg-white hover:bg-slate-50 transition-colors ml-0.5"
               aria-label="Toggle Navigation Menu"
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               <svg
                 width="20"
@@ -158,7 +163,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="pointer-events-auto md:hidden mt-2 p-4 rounded-3xl border border-[#161424]/10 bg-white/95 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.12)] animate-fade-in flex flex-col gap-1.5">
+          <nav id="mobile-navigation" aria-label="Mobile navigation" className="pointer-events-auto absolute top-full left-0 right-0 md:hidden mt-2 p-4 rounded-3xl border border-[#161424]/10 bg-white/95 backdrop-blur-2xl shadow-[0_16px_40px_rgba(0,0,0,0.12)] animate-fade-in flex flex-col gap-1.5">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               return (
@@ -196,7 +201,7 @@ export const Navbar: React.FC = () => {
                 </Button>
               </Link>
             </div>
-          </div>
+          </nav>
         )}
       </div>
     </header>

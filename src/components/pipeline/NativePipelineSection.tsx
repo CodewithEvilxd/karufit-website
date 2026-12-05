@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { SectionHeader } from '@/components/ui/SectionHeader';
 import {
   CpuIcon,
@@ -172,7 +173,7 @@ export const NativePipelineSection: React.FC = () => {
   ];
 
   return (
-    <section id="pipeline" className="py-20 sm:py-28 bg-[#FAF8F5] border-b-2 border-[#161424] select-none">
+    <section id="pipeline" className="relative py-20 sm:py-28 bg-[#FAF8F5] border-b-2 border-[#161424] select-none">
       <div className="max-w-7xl mx-auto px-4 sm:px-8">
         <SectionHeader
           badgeText="Engine Architecture"
@@ -180,6 +181,15 @@ export const NativePipelineSection: React.FC = () => {
           title="Why Native Silicon, Not FFmpeg?"
           handwrittenNote="hardware accelerated vs CPU bloat"
           description="Most utility apps bundle a heavy 80MB+ FFmpeg binary that overheats your phone. KaruFit bypasses software emulation and talks directly to your device's hardware encoder."
+        />
+
+        <Image
+          src="/assets/stickers/trazo/trophy.svg"
+          alt=""
+          aria-hidden="true"
+          width={64}
+          height={64}
+          className="pointer-events-none absolute right-8 top-24 hidden w-14 rotate-6 drop-shadow-md lg:block"
         />
 
         {/* 2-Column Clean Architecture & Battle Grid */}

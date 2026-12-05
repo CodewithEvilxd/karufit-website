@@ -154,9 +154,9 @@ export const InteractiveTerminal: React.FC = () => {
       </div>
 
       {/* Terminal Screen Body */}
-      <div className="p-4 sm:p-6 text-xs sm:text-sm font-mono space-y-3 leading-relaxed min-h-[220px]">
+      <div className="min-w-0 p-4 sm:p-6 text-xs sm:text-sm font-mono space-y-3 leading-relaxed min-h-[220px]">
         {/* Command Line Input */}
-        <div className="flex items-center gap-2 text-slate-300">
+        <div className="flex flex-wrap items-start gap-x-2 gap-y-1 text-slate-300 break-all">
           <span className="text-emerald-400 font-bold">user@android-arm64:~$</span>
           <span className="text-[#FEF08A] font-bold">
             {current.cmd}
@@ -192,7 +192,7 @@ export const InteractiveTerminal: React.FC = () => {
       </div>
 
       {/* Terminal Footer Info Bar */}
-      <div className="px-4 py-2 bg-[#141220] border-t border-slate-800/80 flex items-center justify-between text-[10px] text-slate-500">
+      <div className="px-4 py-2 bg-[#141220] border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[10px] text-slate-500">
         <span>KaruFit Shell Protocol • USB ADB Bridge</span>
         <span className="text-slate-400">Target: DQBMHMYDCUZH5HDE</span>
       </div>

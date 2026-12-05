@@ -12,7 +12,7 @@ import { CheckIcon } from '@/components/ui/Icons';
    ========================================================================= */
 
 // 1. Purple Star Smiley Sticker (Matching top-left star in reference video)
-export const StarSmileySticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const StarSmileySticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Vinyl Border */}
@@ -55,7 +55,7 @@ export const StarSmileySticker: React.FC<{ className?: string }> = ({ className 
 );
 
 // 2. Dual Blueberries with Gloss & Leaf (Matching the berries in video)
-export const BlueberrySticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const BlueberrySticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Outline */}
@@ -91,7 +91,7 @@ export const BlueberrySticker: React.FC<{ className?: string }> = ({ className =
 );
 
 // 3. Hot Fire Flame Sticker (Matching the flame in video)
-export const FlameSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const FlameSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -123,7 +123,7 @@ export const FlameSticker: React.FC<{ className?: string }> = ({ className = 'w-
 );
 
 // 4. Lime Green Motel Key Tag Sticker (Matching key tag in video)
-export const KeyTagSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const KeyTagSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 90 130" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -172,7 +172,7 @@ export const KeyTagSticker: React.FC<{ className?: string }> = ({ className = 'w
 );
 
 // 5. Cute Purple Cat with Sunglasses Sticker (Matching the top-right cat in video)
-export const CatSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const CatSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -215,7 +215,7 @@ export const CatSticker: React.FC<{ className?: string }> = ({ className = 'w-fu
 );
 
 // 6. KaruFit 4K Clapperboard / Video Cam Sticker (KaruFit Video Engine)
-export const VideoClapperSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const VideoClapperSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -260,7 +260,7 @@ export const VideoClapperSticker: React.FC<{ className?: string }> = ({ classNam
 );
 
 // 7. Folded PDF Studio Document Sticker (28+ Tools)
-export const PdfStudioSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const PdfStudioSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 90 110" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -309,7 +309,7 @@ export const PdfStudioSticker: React.FC<{ className?: string }> = ({ className =
 );
 
 // 8. Vintage Instant Polaroid Camera Sticker (Lossless Photo Comp)
-export const PolaroidSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const PolaroidSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 90" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -347,7 +347,7 @@ export const PolaroidSticker: React.FC<{ className?: string }> = ({ className = 
 );
 
 // 9. Craft Scissors Sticker (Split & Merge Tool)
-export const ScissorsSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
+const ScissorsSticker: React.FC<{ className?: string }> = ({ className = 'w-full h-full' }) => (
   <svg viewBox="0 0 100 100" className={`${className} filter drop-shadow-[0_12px_24px_rgba(15,23,42,0.22)]`} fill="none" xmlns="http://www.w3.org/2000/svg">
     <g>
       {/* White Die-cut Border */}
@@ -402,70 +402,6 @@ const PROJECT_LINKS: FooterLinkItem[] = [
 ];
 
 /* =========================================================================
-   VINYL STICKERS ON GIANT "KARUFIT" TYPOGRAPHY (Interactive + Calm Physics)
-   ========================================================================= */
-
-interface VinylStickerConfig {
-  id: string;
-  Component: React.FC<{ className?: string }>;
-  positionClass: string;
-  sizeClass: string;
-  initialRotate: number;
-}
-
-const GIANT_TYPOGRAPHY_STICKERS: VinylStickerConfig[] = [
-  {
-    id: 'star-smiley',
-    Component: StarSmileySticker,
-    positionClass: 'left-[2%] top-[18%]',
-    sizeClass: 'w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8',
-    initialRotate: -9,
-  },
-  {
-    id: 'blueberries',
-    Component: BlueberrySticker,
-    positionClass: 'left-[18%] top-[54%]',
-    sizeClass: 'w-5.5 h-5.5 sm:w-6.5 sm:h-6.5 md:w-7.5 md:h-7.5',
-    initialRotate: 7,
-  },
-  {
-    id: 'video-clapper',
-    Component: VideoClapperSticker,
-    positionClass: 'left-[34%] top-[34%]',
-    sizeClass: 'w-6 h-6 sm:w-7.5 sm:h-7.5 md:w-8.5 md:h-8.5',
-    initialRotate: -6,
-  },
-  {
-    id: 'flame',
-    Component: FlameSticker,
-    positionClass: 'left-[49%] top-[42%]',
-    sizeClass: 'w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7',
-    initialRotate: 8,
-  },
-  {
-    id: 'keytag',
-    Component: KeyTagSticker,
-    positionClass: 'left-[64%] top-[22%]',
-    sizeClass: 'w-6 h-8 sm:w-7 sm:h-10 md:w-8 md:h-11',
-    initialRotate: -8,
-  },
-  {
-    id: 'polaroid',
-    Component: PolaroidSticker,
-    positionClass: 'left-[77%] top-[28%]',
-    sizeClass: 'w-6 h-5.5 sm:w-7.5 sm:h-7 md:w-8.5 md:h-7.5',
-    initialRotate: 6,
-  },
-  {
-    id: 'cool-cat',
-    Component: CatSticker,
-    positionClass: 'left-[90%] top-[24%]',
-    sizeClass: 'w-6 h-6 sm:w-7.5 sm:h-7.5 md:w-8.5 md:h-8.5',
-    initialRotate: 12,
-  },
-];
-
-/* =========================================================================
    MAIN FOOTER COMPONENT
    ========================================================================= */
 
@@ -478,10 +414,13 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative bg-[#FAF8F5] pt-6 sm:pt-8 select-none overflow-hidden border-t-2 border-[#161424]">
+    <footer className="relative isolate bg-[#FAF8F5] pt-8 sm:pt-10 select-none overflow-hidden">
+      <div aria-hidden="true" className="absolute inset-0 z-0 bg-cover bg-center opacity-50" style={{ backgroundImage: "url(/assets/footer-himalayan-print.jpg)" }} />
+      <div aria-hidden="true" className="absolute inset-0 z-0 bg-gradient-to-b from-[#FAF8F5]/85 via-[#FAF8F5]/35 to-[#FAF8F5]/55" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 z-[1] h-12 bg-gradient-to-b from-[#FAF8F5] via-[#FAF8F5]/80 to-transparent shadow-[inset_0_10px_14px_-8px_#FAF8F5]" />
       {/* 1. COMPACT TOP EDITORIAL & LINK SECTION */}
-      <div className="max-w-6xl mx-auto px-6 sm:px-8 pb-4 sm:pb-6 relative z-10">
-        <div className="flex flex-col md:flex-row md:items-start justify-between gap-6 sm:gap-10">
+      <div className="max-w-6xl mx-auto px-5 sm:px-8 pb-3 sm:pb-4 relative z-10">
+        <div className="flex flex-col md:flex-row md:items-start justify-between gap-4 sm:gap-6">
           {/* Left Punchy Headline */}
           <div className="flex-1 max-w-md">
             <h3 className="font-display font-black text-2xl sm:text-3xl text-[#161424] leading-tight tracking-tight mb-2">
@@ -512,13 +451,13 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Right Link Columns with Animated Mini-Sticker Pop-In */}
-          <div className="flex gap-12 sm:gap-20">
+          <div className="flex gap-8 sm:gap-12">
             {/* Column 1: TOOLS */}
             <div>
               <span className="block font-mono text-[11px] font-black uppercase tracking-wider text-[#94A3B8] mb-3.5">
                 TOOLS
               </span>
-              <ul className="flex flex-col gap-2.5">
+              <ul className="flex flex-col gap-2">
                 {TOOLS_LINKS.map((link) => {
                   const MiniStickerComp = link.MiniSticker;
                   return (
@@ -555,7 +494,7 @@ export const Footer: React.FC = () => {
               <span className="block font-mono text-[11px] font-black uppercase tracking-wider text-[#94A3B8] mb-3.5">
                 PROJECT
               </span>
-              <ul className="flex flex-col gap-2.5">
+              <ul className="flex flex-col gap-2">
                 {PROJECT_LINKS.map((link) => {
                   const MiniStickerComp = link.MiniSticker;
                   return (
@@ -616,56 +555,25 @@ export const Footer: React.FC = () => {
         </div>
       </div>
 
-      {/* 2. SKY-BLUE GRADIENT STAGE WITH COMPACT HEIGHT & ELONGATED/WIDE NAME */}
-      <div className="relative w-full overflow-hidden flex flex-col items-center justify-end select-none pt-2 sm:pt-3 pb-1 sm:pb-2">
-        {/* Atmospheric Sky Backdrop Gradient (Exact from video) */}
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              'linear-gradient(180deg, transparent 0%, rgba(219,234,254,0.3) 25%, #93C5FD 65%, #3B82F6 100%)',
-          }}
-        />
-
-        {/* Text + Small Die-Cut Letter Stickers Canvas */}
-        <div className="relative inline-block mx-auto leading-none select-none px-4 sm:px-8">
-          {/* Wide / Lamba Stretched White "KaruFit" Typography */}
-          <h2
-            className="font-display font-black text-6xl sm:text-7xl md:text-8xl lg:text-[115px] xl:text-[135px] leading-none tracking-[0.20em] sm:tracking-[0.25em] md:tracking-[0.30em] text-white select-none pointer-events-none drop-shadow-[0_10px_20px_rgba(29,78,216,0.32)]"
-          >
-            KaruFit
-          </h2>
-
-          {/* Small Cute Stickers Pinned Directly Onto Stretched Letters */}
-          {GIANT_TYPOGRAPHY_STICKERS.map((sticker) => {
-            const StickerComponent = sticker.Component;
-            return (
-              <motion.div
-                key={sticker.id}
-                initial={{ rotate: sticker.initialRotate }}
-                whileHover={{
-                  scale: 1.18,
-                  rotate: sticker.initialRotate > 0 ? sticker.initialRotate + 4 : sticker.initialRotate - 4,
-                  y: -3,
-                  transition: { type: 'spring', stiffness: 420, damping: 20 },
-                }}
-                whileTap={{ scale: 0.94 }}
-                drag
-                dragConstraints={{ left: -20, right: 20, top: -15, bottom: 15 }}
-                dragElastic={0.16}
-                onDragStart={() => soundFx.playPop(620)}
-                className={`absolute cursor-grab active:cursor-grabbing z-20 ${sticker.positionClass} ${sticker.sizeClass}`}
-              >
-                <StickerComponent />
-              </motion.div>
-            );
-          })}
+      {/* 2. Himalayan print with an ASCII-style wordmark */}
+      <div className="relative z-10 w-full min-h-[170px] sm:min-h-[230px] md:min-h-[320px] overflow-hidden flex flex-col items-center justify-center select-none px-4 pt-5 pb-3">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 flex items-end justify-center overflow-hidden select-none">
+          <span className="font-display font-bold uppercase whitespace-nowrap text-[clamp(5rem,25vw,36rem)] leading-[0.7] tracking-[-0.07em] text-[#17365D]/10">
+            KARUFIT
+          </span>
         </div>
-
+        <div className="relative z-10 mx-auto w-full max-w-6xl text-center">
+          <p className="mb-2 font-mono text-[9px] sm:text-xs font-bold uppercase tracking-[0.32em] text-[#ffbd72] drop-shadow-md">
+            {'// OFFLINE MEDIA STUDIO //'}
+          </p>
+          <p className="mt-3 font-mono text-[9px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#161424]/90 drop-shadow-md">
+            {'[ PRIVATE BY DESIGN ]  ::  [ BUILT FOR ANDROID ]'}
+          </p>
+        </div>
         {/* 3. SUB-FOOTER STRIP */}
-        <div className="relative z-30 w-full bg-[#161424] text-white py-2.5 px-6 sm:px-8 border-t-2 border-[#161424] mt-3 sm:mt-4">
-          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-[11px] font-mono">
-            <div className="flex items-center gap-2 text-neutral-300">
+        <div className="relative z-30 w-full bg-transparent text-[#161424] py-1.5 px-5 sm:px-8 mt-2">
+          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] font-mono">
+            <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-[#334155]">
               <span>&copy; {new Date().getFullYear()} KaruFit Studio</span>
               <span>&bull;</span>
               <span>MIT License</span>
@@ -673,7 +581,7 @@ export const Footer: React.FC = () => {
               <span>Zero Tracking</span>
             </div>
 
-            <div className="flex items-center gap-4 text-neutral-200">
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[#334155]">
               <span className="flex items-center gap-1.5 text-emerald-400 font-bold">
                 <CheckIcon className="w-3.5 h-3.5" />
                 100% On-Device

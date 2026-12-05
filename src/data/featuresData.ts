@@ -122,7 +122,7 @@ export const FEATURES_DATA: FeatureItem[] = [
   },
 ];
 
-export const FAQ_DATA: FaqItem[] = [
+const FAQ_DATA: FaqItem[] = [
   {
     question: 'How does KaruFit achieve 80%+ file shrinkage without ruining quality?',
     answer:

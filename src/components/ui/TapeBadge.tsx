@@ -11,7 +11,7 @@ interface TapeBadgeProps {
   className?: string;
 }
 
-export const TapeBadge: React.FC<TapeBadgeProps> = ({
+const TapeBadge: React.FC<TapeBadgeProps> = ({
   text,
   children,
   color = 'yellow',

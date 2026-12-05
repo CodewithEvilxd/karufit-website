@@ -64,6 +64,14 @@ export const PdfToolsCatalog: React.FC = () => {
             fill
             className="object-cover"
           />
+          <Image
+            src="/assets/stickers/trazo/yellow-pencil.svg"
+            alt=""
+            aria-hidden="true"
+            width={64}
+            height={64}
+            className="pointer-events-none absolute bottom-1 right-1 z-10 w-12 rotate-12 drop-shadow-md sm:w-14"
+          />
           <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[#FEF08A] border border-[#161424] text-[9px] font-mono font-black text-[#17365D]">
             HANDMADE ART
           </div>
@@ -144,10 +152,10 @@ export const PdfToolsCatalog: React.FC = () => {
 
       {/* Tool Detail Interactive Modal (Openside & Pippo style) */}
       {activeModalTool && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
-          <div className="bg-white border-2 border-[#161424] rounded-3xl shadow-scribely-lg max-w-lg w-full p-6 animate-bounce-subtle relative">
-            <div className="flex items-center justify-between pb-4 border-b-2 border-[#161424]">
-              <div className="flex items-center gap-2">
+        <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto p-3 sm:p-4 bg-black/60 backdrop-blur-xs">
+          <div role="dialog" aria-modal="true" aria-labelledby="tool-dialog-title" className="bg-white border-2 border-[#161424] rounded-3xl shadow-scribely-lg max-w-lg w-full max-h-[calc(100dvh-1.5rem)] overflow-y-auto p-4 sm:p-6 animate-bounce-subtle relative">
+            <div className="flex items-start justify-between gap-3 pb-4 border-b-2 border-[#161424]">
+              <div className="flex flex-wrap items-center gap-2 min-w-0">
                 <span className={`text-[11px] font-mono font-bold px-2.5 py-1 rounded-full border border-[#161424]/30 ${activeModalTool.pillColor}`}>
                   {activeModalTool.pillText}
                 </span>
@@ -167,7 +175,7 @@ export const PdfToolsCatalog: React.FC = () => {
             </div>
 
             <div className="py-4 space-y-3">
-              <h3 className="text-xl sm:text-2xl font-display font-black text-[#17365D]">
+              <h3 id="tool-dialog-title" className="text-xl sm:text-2xl font-display font-black text-[#17365D]">
                 {activeModalTool.title}
               </h3>
               <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">

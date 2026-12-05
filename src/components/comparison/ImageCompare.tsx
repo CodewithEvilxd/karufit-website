@@ -182,5 +182,3 @@ export function ImageCompare({
   );
 }
 
-export const Compare = ImageCompare;
-export default ImageCompare;

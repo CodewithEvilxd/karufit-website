@@ -9,7 +9,7 @@ interface KaruMascotProps {
   size?: number;
 }
 
-export const KaruMascot: React.FC<KaruMascotProps> = ({
+const KaruMascot: React.FC<KaruMascotProps> = ({
   className = '',
   size = 140,
 }) => {
