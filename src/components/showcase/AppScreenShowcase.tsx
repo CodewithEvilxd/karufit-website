@@ -240,12 +240,12 @@ export const AppScreenShowcase: React.FC = () => {
             </div>
 
             {/* Live Spec Indicators */}
-            <div className="grid grid-cols-3 gap-2 w-full pt-4 border-t-2 border-dashed border-[#161424]/15 mb-6">
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-3 gap-2 w-full pt-4 border-t-2 border-dashed border-[#161424]/15 mb-6">
               <div className="p-2 rounded-xl bg-amber-50 border border-amber-300 text-center">
                 <span className="text-[10px] font-mono uppercase text-amber-900 font-bold block">
                   Engine
                 </span>
-                <span className="text-xs sm:text-sm font-mono font-black text-[#17365D]">
+                <span className="block break-words text-xs sm:text-sm font-mono font-black text-[#17365D]">
                   {current.stats.engine}
                 </span>
               </div>
@@ -254,7 +254,7 @@ export const AppScreenShowcase: React.FC = () => {
                 <span className="text-[10px] font-mono uppercase text-emerald-900 font-bold block">
                   Execution
                 </span>
-                <span className="text-xs sm:text-sm font-mono font-black text-emerald-900">
+                <span className="block break-words text-xs sm:text-sm font-mono font-black text-emerald-900">
                   {current.stats.mode}
                 </span>
               </div>
@@ -263,7 +263,7 @@ export const AppScreenShowcase: React.FC = () => {
                 <span className="text-[10px] font-mono uppercase text-sky-900 font-bold block">
                   Telemetry
                 </span>
-                <span className="text-xs sm:text-sm font-mono font-black text-sky-900">
+                <span className="block break-words text-xs sm:text-sm font-mono font-black text-sky-900">
                   {current.stats.privacy}
                 </span>
               </div>
@@ -272,7 +272,7 @@ export const AppScreenShowcase: React.FC = () => {
             {/* Inspect Button */}
             <button
               onClick={() => setIsModalOpen(true)}
-              className="px-5 py-2.5 rounded-xl bg-[#FEF08A] hover:bg-[#FDE047] text-[#17365D] font-mono font-bold text-xs border-2 border-[#161424] shadow-scribely-sm flex items-center gap-2 cursor-pointer transition-colors"
+              className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#FEF08A] hover:bg-[#FDE047] text-[#17365D] font-mono font-bold text-xs border-2 border-[#161424] shadow-scribely-sm flex items-center justify-center gap-2 cursor-pointer transition-colors"
             >
               <AndroidIcon className="w-4 h-4 text-emerald-700" />
               <span>Zoom &amp; Inspect Live Android Screen</span>

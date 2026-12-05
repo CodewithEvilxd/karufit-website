@@ -143,7 +143,7 @@ const KaruMascot: React.FC<KaruMascotProps> = ({
     >
       {/* Interactive Speech Bubble with Pippo-style Tail */}
       {showSpeech && (
-        <div className="absolute -top-16 z-50 bg-white border-2 border-[#161424] text-[#17365D] px-4 py-2 rounded-2xl shadow-scribely font-hand font-bold text-sm whitespace-nowrap animate-bounce-subtle pointer-events-none flex items-center gap-2">
+        <div className="absolute -top-16 z-50 max-w-[calc(100vw-2rem)] bg-white border-2 border-[#161424] text-[#17365D] px-4 py-2 rounded-2xl shadow-scribely font-hand font-bold text-sm whitespace-normal break-words animate-bounce-subtle pointer-events-none flex items-center gap-2">
           <SparklesIcon className="w-4 h-4 text-amber-500 shrink-0" />
           <span>{speechText}</span>
           <div className="absolute -bottom-2.5 left-1/2 -translate-x-1/2 w-0 h-0 border-x-6 border-x-transparent border-t-8 border-t-[#161424]" />

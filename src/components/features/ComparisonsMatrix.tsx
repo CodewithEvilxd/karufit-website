@@ -67,18 +67,18 @@ export const ComparisonsMatrix: React.FC = () => {
       {/* Mac-Style Comparison Window with 3D Back Shadow */}
       <div className="overflow-hidden rounded-3xl border-2 border-[#161424] bg-white shadow-[6px_6px_0px_#17365D,0_16px_36px_rgba(23,54,93,0.12)]">
         {/* Window Title Bar */}
-        <div className="flex items-center justify-between border-b-2 border-[#161424] bg-[#FAF8F5] px-6 py-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-[#161424] bg-[#FAF8F5] px-3 sm:px-6 py-3.5">
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-2.5 rounded-full bg-[#EF4444]" />
             <span className="w-2.5 h-2.5 rounded-full bg-[#F59E0B]" />
             <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]" />
             <span className="ml-3 text-xs font-mono font-semibold text-[#161424]">architecture_matrix.spec</span>
           </div>
-          <span className="text-[11px] font-mono text-[#64748B]">Updated for Android 15 &bull; Snapdragon 8 Elite</span>
+          <span className="w-full sm:w-auto text-[10px] sm:text-[11px] font-mono text-[#64748B]">Updated for Android 15 &bull; Snapdragon 8 Elite</span>
         </div>
 
         {/* Table Content */}
-        <div className="overflow-x-auto">
+        <div className="hidden overflow-x-auto md:block">
           <table className="w-full text-left text-xs sm:text-sm">
             <thead>
               <tr className="border-b border-black/[0.06] bg-[#FAF8F5]/40 text-xs font-mono text-[#64748B]">
@@ -115,6 +115,32 @@ export const ComparisonsMatrix: React.FC = () => {
               ))}
             </tbody>
           </table>
+        </div>
+
+        <div className="grid gap-3 p-3 md:hidden">
+          {comparisonRows.map((row) => (
+            <article key={row.metric} className="min-w-0 rounded-2xl border-2 border-[#161424]/15 bg-white p-3">
+              <h3 className="mb-3 font-mono text-xs font-bold text-[#161424]">{row.metric}</h3>
+              <dl className="space-y-2.5 text-xs">
+                <div className="rounded-xl bg-emerald-50 p-2.5">
+                  <dt className="mb-1 flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase text-emerald-800">
+                    <AndroidIcon className="h-3.5 w-3.5 shrink-0" /> KaruFit
+                  </dt>
+                  <dd className="break-words font-sans font-bold text-emerald-900">{row.karufit}</dd>
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <div className="min-w-0 rounded-xl bg-[#FAF8F5] p-2.5">
+                    <dt className="mb-1 font-mono text-[9px] font-bold uppercase text-[#64748B]">FFmpeg Apps</dt>
+                    <dd className="break-words font-sans text-[#475569]">{row.ffmpeg}</dd>
+                  </div>
+                  <div className="min-w-0 rounded-xl bg-[#FAF8F5] p-2.5">
+                    <dt className="mb-1 font-mono text-[9px] font-bold uppercase text-[#64748B]">Cloud Tools</dt>
+                    <dd className="break-words font-sans text-[#475569]">{row.cloud}</dd>
+                  </div>
+                </div>
+              </dl>
+            </article>
+          ))}
         </div>
 
         {/* Table Footer */}

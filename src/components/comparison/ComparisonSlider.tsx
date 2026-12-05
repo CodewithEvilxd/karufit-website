@@ -136,7 +136,7 @@ export const ComparisonSlider: React.FC = () => {
           onMouseMove={handleMouseMove}
           onTouchMove={handleTouchMove}
           onClick={(e) => handleMove(e.clientX)}
-          className="relative w-full h-[360px] sm:h-[480px] md:h-[540px] rounded-2xl overflow-hidden cursor-ew-resize select-none border-2 border-[#161424] bg-black"
+          className="relative w-full h-[min(360px,100vw)] sm:h-[480px] md:h-[540px] rounded-2xl overflow-hidden cursor-ew-resize select-none border-2 border-[#161424] bg-black touch-pan-y"
         >
           {/* Preset Images Mapping */}
           {/* Layer 1: Compressed Video Output (Right side / Full background) */}
@@ -234,7 +234,7 @@ export const ComparisonSlider: React.FC = () => {
           </div>
 
           {/* Bottom Video Controls Overlay */}
-          <div className="absolute bottom-3 left-3 right-3 z-20 flex items-center justify-between gap-3 px-3 py-2 rounded-xl bg-black/75 backdrop-blur-md border border-white/20">
+          <div className="absolute bottom-3 left-3 right-3 z-20 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-3 py-2 rounded-xl bg-black/75 backdrop-blur-md border border-white/20">
             <div className="flex items-center gap-2">
               <button
                 onClick={(e) => {
@@ -272,7 +272,7 @@ export const ComparisonSlider: React.FC = () => {
             </div>
 
             {/* Visual Scrubber Track */}
-            <div className="flex-1 max-w-xs sm:max-w-md h-2 rounded-full bg-white/20 overflow-hidden relative">
+            <div className="order-3 basis-full sm:order-none sm:basis-auto min-w-0 flex-1 max-w-xs sm:max-w-md h-2 rounded-full bg-white/20 overflow-hidden relative">
               <div className="w-[32%] h-full bg-[#FEF08A] rounded-full" />
             </div>
 

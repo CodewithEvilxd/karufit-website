@@ -105,8 +105,8 @@ export const PdfToolsCatalog: React.FC = () => {
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Search tools (e.g. merge, compress, watermark, bates)..."
-            className="w-full pl-11 pr-4 py-3 bg-white dark:bg-[#1A1828] border-2 border-[#161424] dark:border-[#38354D] rounded-2xl shadow-brutal-sm text-sm font-sans text-[#161424] dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-400 placeholder-slate-400"
+            placeholder="Search PDF tools..."
+            className="w-full min-w-0 pl-11 pr-4 py-3 bg-white dark:bg-[#1A1828] border-2 border-[#161424] dark:border-[#38354D] rounded-2xl shadow-brutal-sm text-sm font-sans text-[#161424] dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-400 placeholder-slate-400"
           />
           <SearchIcon className="w-5 h-5 text-slate-400 absolute left-3.5 pointer-events-none" />
         </div>
@@ -153,7 +153,7 @@ export const PdfToolsCatalog: React.FC = () => {
       {/* Tool Detail Interactive Modal (Openside & Pippo style) */}
       {activeModalTool && (
         <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto p-3 sm:p-4 bg-black/60 backdrop-blur-xs">
-          <div role="dialog" aria-modal="true" aria-labelledby="tool-dialog-title" className="bg-white border-2 border-[#161424] rounded-3xl shadow-scribely-lg max-w-lg w-full max-h-[calc(100dvh-1.5rem)] overflow-y-auto p-4 sm:p-6 animate-bounce-subtle relative">
+          <div role="dialog" aria-modal="true" aria-labelledby="tool-dialog-title" className="bg-white border-2 border-[#161424] rounded-3xl shadow-scribely-lg max-w-lg w-full min-w-0 max-h-[calc(100dvh-1.5rem)] overflow-y-auto p-4 sm:p-6 animate-bounce-subtle relative">
             <div className="flex items-start justify-between gap-3 pb-4 border-b-2 border-[#161424]">
               <div className="flex flex-wrap items-center gap-2 min-w-0">
                 <span className={`text-[11px] font-mono font-bold px-2.5 py-1 rounded-full border border-[#161424]/30 ${activeModalTool.pillColor}`}>

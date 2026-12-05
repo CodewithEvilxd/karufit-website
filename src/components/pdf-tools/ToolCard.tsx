@@ -55,8 +55,8 @@ export const ToolCard: React.FC<ToolCardProps> = ({ tool, onSelect }) => {
         </p>
       </div>
 
-      <div className="mt-4 pt-3 border-t border-dashed border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs">
-        <span className="font-mono text-[11px] text-slate-500 font-bold uppercase">
+      <div className="mt-4 pt-3 border-t border-dashed border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-xs">
+        <span className="min-w-0 break-words font-mono text-[11px] text-slate-500 font-bold uppercase">
           {tool.engine}
         </span>
         <span className="inline-flex items-center gap-1 font-display font-bold text-indigo-600 dark:text-amber-400">

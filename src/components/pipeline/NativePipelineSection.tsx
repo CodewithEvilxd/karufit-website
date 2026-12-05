@@ -196,7 +196,7 @@ export const NativePipelineSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
           {/* Left Column: 4 Clean Architecture Steps */}
           <div className="lg:col-span-6 flex flex-col gap-3">
-            <div className="flex items-center justify-between mb-2">
+            <div className="flex flex-wrap items-center justify-between gap-1.5 mb-2">
               <span className="text-xs font-mono font-black text-[#17365D] uppercase tracking-wider">
                 ✦ 4-STAGE HARDWARE SILICON FLOW
               </span>
@@ -241,7 +241,7 @@ export const NativePipelineSection: React.FC = () => {
           <div className="lg:col-span-6 flex flex-col gap-4">
             {/* KaruFit Native Card */}
             <div className="p-6 rounded-3xl bg-emerald-50/90 border-3 border-[#161424] shadow-scribely relative overflow-hidden">
-              <div className="flex items-center justify-between mb-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-mono font-black uppercase border border-emerald-400">
                   <LightningIcon className="w-3.5 h-3.5 text-emerald-700" />
                   <span>KaruFit Android Engine</span>
@@ -258,7 +258,7 @@ export const NativePipelineSection: React.FC = () => {
                 Taps straight into dedicated silicon encoders inside Qualcomm Snapdragon, MediaTek Dimensity, Google Tensor, and Samsung Exynos chips.
               </p>
 
-              <div className="grid grid-cols-2 gap-2.5 mt-5">
+              <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-2.5 mt-5">
                 {[
                   { label: 'Encode Speed', val: '4.2s (1080p 60fps)', color: 'text-emerald-800' },
                   { label: 'Thermal Temp', val: 'Cool Ambient (~31°C)', color: 'text-emerald-800' },
@@ -279,7 +279,7 @@ export const NativePipelineSection: React.FC = () => {
 
             {/* Standard FFmpeg Wrappers Card */}
             <div className="p-6 rounded-3xl bg-slate-100 border-2 border-[#161424] opacity-85 shadow-scribely-sm">
-              <div className="flex items-center justify-between mb-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-mono font-bold uppercase border border-slate-300">
                   Standard App Wrappers
                 </span>
@@ -295,7 +295,7 @@ export const NativePipelineSection: React.FC = () => {
                 Standard utilities bundle heavy precompiled FFmpeg command binaries. Frames are rendered in high-heat CPU software thread loops that drain your battery.
               </p>
 
-              <div className="grid grid-cols-2 gap-2.5 mt-5">
+              <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-2.5 mt-5">
                 {[
                   { label: 'Encode Speed', val: '28.6s (Laggy)', color: 'text-rose-700' },
                   { label: 'Thermal Temp', val: 'Phone Gets Hot (~44°C)', color: 'text-rose-700' },
@@ -352,7 +352,7 @@ export const NativePipelineSection: React.FC = () => {
             <span className="text-xs font-mono font-bold text-[#64748B] block mb-3">
               SELECT TARGET HARDWARE ARCHITECTURE:
             </span>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+              <div className="grid grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
               {chipsets.map((chip, idx) => (
                 <button
                   key={chip.id}
@@ -412,7 +412,7 @@ export const NativePipelineSection: React.FC = () => {
             </div>
 
             {/* 4 Live Gauges Grid */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-4 gap-3">
               <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
                 <span className="text-[10px] font-mono text-slate-400 uppercase block">Encoding Speed</span>
                 <span className="text-lg sm:text-xl font-mono font-black text-emerald-400 mt-0.5 block">

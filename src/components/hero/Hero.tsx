@@ -179,9 +179,9 @@ export const Hero: React.FC = () => {
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col items-center text-center">
         {/* 3D Rectangular Sketch Badge with Solid Black 3D Shade */}
-        <div className="mb-6 inline-flex items-center gap-2 sm:gap-3 px-4 sm:px-5 py-1.5 sm:py-2 rounded-xl bg-[#FEF08A] text-[#161424] border-2 border-[#161424] shadow-[4px_4px_0px_#161424] select-none">
+        <div className="mb-6 inline-flex max-w-full flex-wrap items-center justify-center gap-2 sm:gap-3 px-3 sm:px-5 py-1.5 sm:py-2 rounded-xl bg-[#FEF08A] text-[#161424] border-2 border-[#161424] shadow-[4px_4px_0px_#161424] select-none">
           <span className="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-pulse border border-[#161424] shrink-0" />
-          <span className="font-hand font-bold text-lg sm:text-2xl tracking-wide text-[#161424]">
+          <span className="font-hand font-bold text-base sm:text-2xl tracking-wide text-center text-[#161424]">
             100% on-device &bull; hardware silicon direct &bull; zero cloud upload
           </span>
           <span className="text-sm font-bold text-[#161424] shrink-0">✦</span>
@@ -229,14 +229,14 @@ export const Hero: React.FC = () => {
                   soundFx.playClick(720);
                   setActiveChip(item.id);
                 }}
-                className={`flex-1 py-2 sm:py-2.5 px-2 sm:px-3 rounded-xl text-xs sm:text-sm font-mono font-bold transition-all flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap cursor-pointer select-none ${
+                className={`min-w-0 flex-1 py-1.5 sm:py-2.5 px-1 md:px-3 rounded-xl text-[10px] md:text-sm font-mono font-bold transition-all flex flex-col md:flex-row items-center justify-center gap-0.5 md:gap-1.5 leading-tight whitespace-normal md:whitespace-nowrap cursor-pointer select-none ${
                   isSelected
                     ? 'bg-[#FEF08A] text-[#161424] shadow-inner font-extrabold border border-[#161424]/40'
                     : 'text-[#475569] hover:text-[#161424] hover:bg-[#FAF8F5]'
                 }`}
               >
                 <span className="whitespace-nowrap">{item.label}</span>
-                <span className={`text-[10px] sm:text-[11px] font-mono whitespace-nowrap shrink-0 ${isSelected ? 'text-[#161424] font-black' : 'text-[#94A3B8]'}`}>
+                <span className={`text-[8px] md:text-[11px] font-mono whitespace-nowrap shrink-0 ${isSelected ? 'text-[#161424] font-black' : 'text-[#94A3B8]'}`}>
                   ({item.badge})
                 </span>
               </button>
@@ -250,7 +250,7 @@ export const Hero: React.FC = () => {
             href={current.href}
             download={current.download}
             onClick={handleDownloadClick}
-            className="px-6 sm:px-7 py-3 sm:py-3.5 rounded-2xl bg-[#FEF08A] hover:bg-[#FDE047] text-[#161424] border-2 border-[#161424] shadow-[3px_3px_0px_#161424] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all duration-150 flex items-center gap-2.5 font-bold cursor-pointer group"
+            className="max-w-full px-3.5 sm:px-7 py-3 sm:py-3.5 rounded-2xl bg-[#FEF08A] hover:bg-[#FDE047] text-[#161424] border-2 border-[#161424] shadow-[3px_3px_0px_#161424] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all duration-150 flex items-center justify-center gap-2 sm:gap-2.5 font-bold cursor-pointer group"
           >
             <span className="w-5 h-5 rounded-full bg-[#161424] flex items-center justify-center text-[#FEF08A] text-xs">
               <AndroidIcon className="w-3.5 h-3.5" />
@@ -264,7 +264,7 @@ export const Hero: React.FC = () => {
 
           <a
             href="/split-test"
-            className="px-6 sm:px-7 py-3 sm:py-3.5 rounded-2xl bg-white hover:bg-[#FAF8F5] text-[#161424] border-2 border-[#161424] shadow-[3px_3px_0px_#161424] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all duration-150 flex items-center gap-2.5 font-bold cursor-pointer group"
+            className="max-w-full px-3.5 sm:px-7 py-3 sm:py-3.5 rounded-2xl bg-white hover:bg-[#FAF8F5] text-[#161424] border-2 border-[#161424] shadow-[3px_3px_0px_#161424] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all duration-150 flex items-center justify-center gap-2 sm:gap-2.5 font-bold cursor-pointer group"
           >
             <SlidersIcon className="w-4 h-4 text-[#161424]" />
             <span className="font-display font-extrabold text-sm sm:text-base">Compare Quality</span>

@@ -129,7 +129,7 @@ export const DownloadSection: React.FC = () => {
                 }`}
               >
                 <div>
-                  <div className="flex items-center justify-between mb-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                     <div className={`w-10 h-10 rounded-xl flex items-center justify-center border-2 border-[#161424] ${target.iconBg}`}>
                       <Icon className="w-5 h-5" />
                     </div>
@@ -138,10 +138,10 @@ export const DownloadSection: React.FC = () => {
                     </span>
                   </div>
 
-                  <h3 className="font-display font-black text-lg text-[#161424] tracking-tight">
+                  <h3 className="font-display font-black text-lg text-[#161424] tracking-tight break-words">
                     {target.title}
                   </h3>
-                  <p className="font-sans text-xs text-[#64748B] mt-1 mb-4 leading-relaxed">
+                  <p className="font-sans text-xs text-[#64748B] mt-1 mb-4 leading-relaxed break-words">
                     {target.subtitle}
                   </p>
 
@@ -231,8 +231,8 @@ export const DownloadSection: React.FC = () => {
             Verify your downloaded APK against our official build release signature to guarantee that zero byte modifications were introduced:
           </p>
 
-          <div className="flex items-center justify-between p-3 bg-white border border-[#161424]/30 rounded-xl font-mono text-xs text-[#17365D] overflow-x-auto gap-3">
-            <code className="text-[11px] sm:text-xs text-slate-800 select-all font-bold">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between p-3 bg-white border border-[#161424]/30 rounded-xl font-mono text-xs text-[#17365D] gap-3">
+            <code className="w-full min-w-0 break-all text-[11px] sm:text-xs text-slate-800 select-all font-bold">
               {sampleSha}
             </code>
             <div className="flex items-center gap-2 shrink-0">
@@ -264,7 +264,7 @@ export const DownloadSection: React.FC = () => {
             </div>
           </div>
 
-          <div className="mt-3 flex items-center justify-between text-[11px] font-mono text-[#64748B]">
+          <div className="mt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-[10px] sm:text-[11px] font-mono text-[#64748B]">
             <span>Terminal: sha256sum KaruFit-v1.0.13-universal.apk</span>
             <span>Signed by: Nishant Gaurav (@codewithevilxd)</span>
           </div>

@@ -169,7 +169,7 @@ export const FaqSection: React.FC = () => {
 
         {/* Help footer card */}
         <div className="mt-12 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border-2 border-[#161424] bg-white shadow-[3px_3px_0px_#161424] text-xs font-mono font-semibold text-[#161424]">
+          <div className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 px-4 py-2.5 rounded-xl border-2 border-[#161424] bg-white shadow-[3px_3px_0px_#161424] text-xs font-mono font-semibold text-[#161424]">
             <HelpCircleIcon className="w-4 h-4 text-emerald-600" />
             Have questions or want to request a PDF tool?{' '}
             <a

@@ -51,14 +51,14 @@ export const StorageCalculator: React.FC = () => {
         description="Choose your Android device and shooting format to estimate how much phone storage you recover instantly."
       />
 
-      <div className="relative rounded-3xl p-6 sm:p-10 border-3 border-[#161424] bg-white shadow-scribely-lg">
+      <div className="relative rounded-3xl p-4 sm:p-10 border-3 border-[#161424] bg-white shadow-scribely-lg">
         {/* Device Model Selector Chips */}
         <div className="mb-6">
-          <div className="flex items-center justify-between mb-2.5">
+          <div className="flex flex-wrap items-start gap-1.5 mb-2.5">
             <span className="text-xs font-mono font-bold text-[#17365D] uppercase tracking-wider">
               ✦ Step 1: Select Your Android Flagship
             </span>
-            <span className="text-[11px] font-mono text-[#64748B]">
+            <span className="w-full sm:w-auto text-[10px] sm:text-[11px] font-mono text-[#64748B]">
               Snapdragon 8 Gen 3 &bull; Tensor G4
             </span>
           </div>
@@ -68,7 +68,7 @@ export const StorageCalculator: React.FC = () => {
               <button
                 key={dev.name}
                 onClick={() => applyDevicePreset(idx)}
-                className={`p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer ${
+                className={`min-w-0 p-2.5 sm:p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer ${
                   selectedDeviceIndex === idx
                     ? 'border-[#161424] bg-[#FEF08A] shadow-scribely-sm -translate-y-0.5'
                     : 'border-[#161424]/20 bg-[#FAF8F5] hover:border-[#161424] hover:bg-white'
@@ -85,7 +85,7 @@ export const StorageCalculator: React.FC = () => {
                 <p className="font-display font-black text-xs sm:text-sm text-[#17365D] leading-tight mt-1">
                   {dev.name}
                 </p>
-                <p className="text-[9px] font-mono text-[#64748B] mt-1">
+                <p className="text-[9px] font-mono text-[#64748B] mt-1 break-words">
                   {dev.camera}
                 </p>
               </button>
@@ -122,7 +122,7 @@ export const StorageCalculator: React.FC = () => {
         </div>
 
         {/* Interactive Slider Box with Highlighted Outcome Display */}
-        <div className="space-y-6 max-w-3xl mx-auto bg-[#FAF8F5] p-6 sm:p-8 rounded-3xl border-2 border-[#161424] shadow-scribely-sm">
+        <div className="space-y-6 max-w-3xl mx-auto bg-[#FAF8F5] p-4 sm:p-8 rounded-3xl border-2 border-[#161424] shadow-scribely-sm">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#64748B] block">
@@ -154,7 +154,7 @@ export const StorageCalculator: React.FC = () => {
             className="w-full h-3.5 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-[#17365D]"
           />
 
-          <div className="flex justify-between text-[11px] font-mono text-[#64748B] font-bold">
+          <div className="grid grid-cols-2 gap-x-2 gap-y-1.5 text-[9px] sm:flex sm:justify-between sm:text-[11px] font-mono text-[#64748B] font-bold">
             <span>16 GB (Casual)</span>
             <span>128 GB (Average)</span>
             <span>256 GB (Heavy Shooter)</span>
@@ -163,7 +163,7 @@ export const StorageCalculator: React.FC = () => {
 
           {/* Visual Storage Reclaim Bar */}
           <div className="pt-2 space-y-2.5">
-            <div className="flex justify-between items-center text-xs font-mono font-black">
+            <div className="flex flex-wrap justify-between items-center gap-2 text-[10px] sm:text-xs font-mono font-black">
               <span className="text-emerald-800 flex items-center gap-1.5 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-400">
                 <CheckIcon className="w-3.5 h-3.5 text-emerald-800" />
                 RECLAIMED: {savedGb} GB (-84%)
@@ -175,13 +175,13 @@ export const StorageCalculator: React.FC = () => {
 
             <div className="w-full h-8 rounded-2xl border-2 border-[#161424] overflow-hidden flex bg-neutral-200 shadow-inner">
               <div
-                className="h-full bg-emerald-500 transition-all duration-300 flex items-center justify-center text-xs text-white font-mono font-black tracking-wide"
+                className="h-full min-w-0 bg-emerald-500 transition-all duration-300 flex items-center justify-center text-[9px] sm:text-xs text-white font-mono font-black tracking-wide overflow-hidden whitespace-nowrap"
                 style={{ width: `${(savedGb / libraryGb) * 100}%` }}
               >
                 {savedGb} GB FREED (84%)
               </div>
               <div
-                className="h-full bg-[#17365D] transition-all duration-300 flex items-center justify-center text-[10px] text-white font-mono font-bold"
+                className="h-full min-w-0 bg-[#17365D] transition-all duration-300 flex items-center justify-center text-[9px] sm:text-[10px] text-white font-mono font-bold overflow-hidden whitespace-nowrap"
                 style={{ width: `${(remainingGb / libraryGb) * 100}%` }}
               >
                 {remainingGb} GB

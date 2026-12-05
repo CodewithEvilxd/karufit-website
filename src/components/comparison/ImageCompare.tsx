@@ -57,6 +57,7 @@ export function ImageCompare({
   const H_CURRENT = height;
   const [p, setP] = useState(0.5);
   const [bend, setBend] = useState(0);
+  const [renderWidth, setRenderWidth] = useState(W_CURRENT);
   const cur = useRef(0.5);
   const target = useRef<number | null>(null);
   /* the ends of the line, and how fast they are moving */
@@ -98,6 +99,18 @@ export function ImageCompare({
   const place = (v: number) => { target.current = null; cur.current = v; setP(v); loop(); };
   useEffect(() => () => cancelAnimationFrame(raf.current), []);
 
+  useEffect(() => {
+    const parent = box.current?.parentElement?.parentElement;
+    if (!parent) return;
+    const updateWidth = () => {
+      setRenderWidth(Math.min(W_CURRENT, Math.max(1, parent.getBoundingClientRect().width - 16)));
+    };
+    updateWidth();
+    const observer = new ResizeObserver(updateWidth);
+    observer.observe(parent);
+    return () => observer.disconnect();
+  }, [W_CURRENT]);
+
   const at = (cx: number) => {
     const r = box.current!.getBoundingClientRect();
     return clamp((cx - r.left) / r.width, 0, 1);
@@ -106,10 +119,13 @@ export function ImageCompare({
   const r = clamp(corner, 0, 28);
   /* the line as a curve: ends at x - bend, and a control point at
      x + bend so the curve passes exactly through the knob */
-  const x = p * W_CURRENT;
-  const top = x - bend;
-  const curve = `M ${top.toFixed(2)} 0 Q ${(x + bend).toFixed(2)} ${H_CURRENT / 2} ${top.toFixed(2)} ${H_CURRENT}`;
-  const cut = `path("M 0 0 L ${top.toFixed(2)} 0 Q ${(x + bend).toFixed(2)} ${H_CURRENT / 2} ${top.toFixed(2)} ${H_CURRENT} L 0 ${H_CURRENT} Z")`;
+  const renderHeight = renderWidth * H_CURRENT / W_CURRENT;
+  const scale = renderWidth / W_CURRENT;
+  const x = p * renderWidth;
+  const renderBend = bend * scale;
+  const top = x - renderBend;
+  const curve = `M ${top.toFixed(2)} 0 Q ${(x + renderBend).toFixed(2)} ${renderHeight / 2} ${top.toFixed(2)} ${renderHeight}`;
+  const cut = `path("M 0 0 L ${top.toFixed(2)} 0 Q ${(x + renderBend).toFixed(2)} ${renderHeight / 2} ${top.toFixed(2)} ${renderHeight} L 0 ${renderHeight} Z")`;
 
   return (
     <div
@@ -122,7 +138,7 @@ export function ImageCompare({
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(p * 100)}
-      style={{ width: W_CURRENT, height: H_CURRENT, borderRadius: r, "--p": p } as React.CSSProperties}
+      style={{ width: renderWidth, height: renderHeight, borderRadius: r, "--p": p } as React.CSSProperties}
       onPointerDown={(e) => {
         try { e.currentTarget.setPointerCapture(e.pointerId); } catch { /* a scripted pointer */ }
         const v = at(e.clientX);
@@ -168,7 +184,7 @@ export function ImageCompare({
           <span className="cmp-tag cmp-right" style={{ opacity: clamp((0.86 - p) * 4, 0, 1) }}>After</span>
         </>
       )}
-      <svg className="cmp-line" width={W_CURRENT} height={H_CURRENT} viewBox={`0 0 ${W_CURRENT} ${H_CURRENT}`} aria-hidden="true">
+      <svg className="cmp-line" width={renderWidth} height={renderHeight} viewBox={`0 0 ${renderWidth} ${renderHeight}`} aria-hidden="true">
         <path d={curve} />
       </svg>
       <span className="cmp-grip" style={{ left: x }}>

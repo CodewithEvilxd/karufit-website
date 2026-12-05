@@ -77,7 +77,7 @@ export const FeaturesBento: React.FC = () => {
             >
               <div>
                 {/* Header row with Stamped Number & Icon */}
-                <div className="flex items-center justify-between mb-4 pt-1">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4 pt-1">
                   <div className="inline-flex items-center gap-2 px-3 py-1 bg-white rounded-xl border border-[#161424]/30 shadow-xs">
                     <Icon className="w-4 h-4 text-[#17365D]" />
                     <span className="text-xs font-mono font-bold text-[#17365D] uppercase tracking-wide">
@@ -117,7 +117,7 @@ export const FeaturesBento: React.FC = () => {
                   </div>
                 ))}
 
-                <div className="pt-3 flex items-center justify-between text-xs sm:text-sm font-hand font-bold text-[#0284C7]">
+                <div className="pt-3 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-hand font-bold text-[#0284C7]">
                   <div className="flex items-center gap-1.5">
                     <svg
                       className="w-4 h-4 text-[#0284C7] shrink-0"
